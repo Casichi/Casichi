@@ -17,7 +17,7 @@
 
 ---
 
-### `01 // STACK`
+### STACK
 
 Arquitectura limpia y desacoplada para web, aplicaciones de escritorio nativas e infraestructura autoalojada sin costos fijos innecesarios.
 
@@ -33,7 +33,7 @@ Arquitectura limpia y desacoplada para web, aplicaciones de escritorio nativas e
 
 ---
 
-### `02 // PROYECTOS`
+### PROYECTOS
 
 | Proyecto | Stack | Enfoque |
 | :--- | :--- | :--- |
@@ -44,7 +44,7 @@ Arquitectura limpia y desacoplada para web, aplicaciones de escritorio nativas e
 
 ---
 
-### `03 // ACTIVIDAD`
+### ACTIVIDAD
 
 <p align="left">
   <picture>
