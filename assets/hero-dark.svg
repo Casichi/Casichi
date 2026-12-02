@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="310" viewBox="0 0 900 310" role="img" aria-label="Casichi Studio — Dark Tech">
+  <defs>
+    <pattern id="dotMatrixDark" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.15" fill="#6366F1" opacity="0.24" />
+    </pattern>
+    <radialGradient id="glowIndigo" cx="84%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.18" />
+      <stop offset="55%" stop-color="#22D3EE" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#09090B" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  
+  <rect x="0.5" y="0.5" width="899" height="309" rx="14" fill="#09090B" stroke="#27272A" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="308" rx="13.5" fill="url(#dotMatrixDark)" />
+  <rect x="1" y="1" width="898" height="308" rx="13.5" fill="url(#glowIndigo)" />
+
+  
+  <text x="44" y="45" fill="#A1A1AA" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" letter-spacing="1.8">
+    00 // CASICHI STUDIO
+  </text>
+
+  <rect x="528" y="27" width="328" height="26" rx="13" fill="#111114" stroke="#27272A" stroke-width="1" />
+  <circle cx="545" cy="40" r="3.8" fill="#22C55E" />
+  <text x="557" y="44" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="500">
+    Disponible para nuevos proyectos · A medida
+  </text>
+
+  
+  <text x="44" y="114" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.5">
+    casichi<tspan fill="#6366F1">.</tspan>
+  </text>
+
+  <rect x="218" y="86" width="76" height="28" rx="14" fill="#111114" stroke="#27272A" stroke-width="1" />
+  <text x="256" y="104" text-anchor="middle" fill="#22D3EE" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5" font-weight="500">
+    studio
+  </text>
+
+  
+  <text x="44" y="146" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, Helvetica, Arial, sans-serif" font-size="15">
+    Software a medida · Aplicaciones web desacopladas, escritorio e infraestructura Linux.
+  </text>
+
+  
+  <rect x="44" y="176" width="812" height="96" rx="10" fill="#111114" stroke="#27272A" stroke-width="1" />
+  <line x1="44" y1="206" x2="856" y2="206" stroke="#27272A" stroke-width="1" />
+
+  
+  <circle cx="64" cy="191" r="4" fill="#27272A" />
+  <circle cx="78" cy="191" r="4" fill="#6366F1" opacity="0.8" />
+  <circle cx="92" cy="191" r="4" fill="#22D3EE" opacity="0.8" />
+
+  <text x="112" y="195" fill="#A1A1AA" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">
+    casichi@studio : ~/stack
+  </text>
+
+  <text x="64" y="232" fill="#FAFAFA" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    <tspan fill="#6366F1">$</tspan> capabilities --list
+  </text>
+  <text x="64" y="255" fill="#22D3EE" font-family="&#39;JetBrains Mono&#39;, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12.5">
+    Web Apps (React · TS)  <tspan fill="#27272A">|</tspan>  Desktop (Tauri)  <tspan fill="#27272A">|</tspan>  Backend &amp; Self-Hosted (PocketBase · AWS · Linux)
+  </text>
+</svg>

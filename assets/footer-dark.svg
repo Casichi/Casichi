@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="68" viewBox="0 0 900 68" role="img" aria-label="Casichi Studio Footer Dark">
+  <defs>
+    <pattern id="dotFooterDark" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#22D3EE" opacity="0.2" />
+    </pattern>
+  </defs>
+  <rect x="0.5" y="0.5" width="899" height="67" rx="12" fill="#09090B" stroke="#27272A" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="66" rx="11.5" fill="url(#dotFooterDark)" />
+  <text x="36" y="40" fill="#FAFAFA" font-family="-apple-system, BlinkMacSystemFont, &#39;Segoe UI&#39;, Roboto, sans-serif" font-size="18" font-weight="700" letter-spacing="-0.5">
+    casichi<tspan fill="#6366F1">.</tspan>
+  </text>
+  <text x="116" y="39" fill="#A1A1AA" font-family="&#39;JetBrains Mono&#39;, ui-monospace, Consolas, monospace" font-size="11" letter-spacing="1.2">
+    // SOFTWARE A MEDIDA
+  </text>
+  <text x="864" y="39" text-anchor="end" fill="#A1A1AA" font-family="&#39;JetBrains Mono&#39;, ui-monospace, Consolas, monospace" font-size="11">
+    EOF · BUILT WITH PRECISION
+  </text>
+</svg>
