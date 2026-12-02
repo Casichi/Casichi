@@ -37,7 +37,7 @@ Arquitectura limpia y desacoplada para web, aplicaciones de escritorio nativas e
 
 | Proyecto | Stack | Enfoque |
 | :--- | :--- | :--- |
-| **[Portfolio Engine](https://github.com/Casichi/portfolio-engine)** | `React` · `TypeScript` · `AWS Amplify` | Motor modular para portafolios y CVs interactivos listos para producción. |
+| **[Portfolio Engine](https://master.d3aj31a704mjbj.amplifyapp.com/)** | `React` · `TypeScript` · `AWS Amplify` | Motor modular para portafolios y CVs interactivos listos para producción. |
 | **Sistema de Embarques** *(Privado)* | `Tauri` · `React` · `Tailwind CSS` | App de escritorio empaquetada para Windows con control documental y validación automática de archivos. |
 | **Storefront & Gestión** *(Privado)* | `React` · `Vite` · `PocketBase` | Menú web y panel administrativo con capa de persistencia intercambiable (`LocalStorage` / `PocketBase` / `REST`). |
 | **Suite Clínica** *(Privado)* | `React` · `Tauri` · `TypeScript` | Portal web de reservas para pacientes integrado con backoffice administrativo de escritorio. |
